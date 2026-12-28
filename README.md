@@ -12,7 +12,10 @@
 
 I build Android apps and the web platforms behind them. I’m finishing my BS in Software Engineering at **COMSATS University Islamabad, Attock Campus** and expect to graduate in January 2027.
 
-I like asking what happens after someone taps a button. Does a warehouse pick survive a dropped connection? Can a restaurant and a rider see the same order status? Those questions shaped StockScout and BiteFlow.
+I’m looking for **junior software engineering and React roles**. On our CyberNest team, I focus on the React dashboard. It brings device health, alerts and command history into one view so an administrator can see which actions still need attention.
+
+**[Explore CloudPilot](https://github.com/usman448/CloudPilot)** · [Watch the demo](https://usmanghani-portfolio.vercel.app/#/project/cloudpilot)  
+A React and TypeScript dashboard for following deployments, checking logs and rolling back releases. The Express API uses PostgreSQL through Prisma.
 
 ## Selected work
 
@@ -94,4 +97,4 @@ I like asking what happens after someone taps a button. Does a warehouse pick su
 - **WV Technology, Attock** · Android development intern, 2025. I worked on Android apps in Java and Kotlin.
 - **COMSATS Attock** · Flutter internship training and team leadership in the CLADS Society.
 
-**Open to internships and software projects.** [Email me](mailto:usmanghani73928@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-usman-ghani-739a86408/).
+**Open to junior software engineering roles and internships.** [Email me](mailto:usmanghani73928@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/muhammad-usman-ghani-739a86408/).
